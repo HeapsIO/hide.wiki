@@ -22,6 +22,15 @@ var viewer = new hrt.impl.DomkitViewer(style, res);
 s2d.addChild(viewer);
 ```
 
+## Inherit component
+
+In order to inherit an existing component, you can use the following syntax:
+
+```xml
+<my-custom-comp(inherited-comp, arg1, arg2...)>
+</my-custom-comp>
+```
+
 ## Customize
 
 In order for customize Domkit components to be able to use common global less variables or script variables, you can add the following to your HIDE configuration in `res/props.json`:
