@@ -27,7 +27,7 @@ s2d.addChild(viewer);
 In order to inherit an existing component, you can use the following syntax:
 
 ```xml
-<my-custom-comp(inherited-comp, arg1, arg2...)>
+<my-custom-comp:inherited-comp(arg1, arg2...)>
 </my-custom-comp>
 ```
 
