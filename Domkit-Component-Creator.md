@@ -50,7 +50,7 @@ And on the viewer side, you can define:
 * `viewer.addVariables(hxd.Res.load("ui/style/common.less"))` to add the variables at runtime
 * `viewer.addContext(new MyCustomContext())` to add an execution context
 
-In order to define your custom parsers, add `"domkit-parsers" : ["MyClass"]` to your scripting configuration.
+In order to define your custom parsers, add `"domkit-parsers" : ["MyClass"]` to your HIDE configuration.
 
 
  
